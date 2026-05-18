@@ -1,0 +1,7 @@
+git init
+echo "# Jogo da Forca" > README.md
+git add README.md
+git commit -m "Primeiro commit: README com descrição do projeto"
+git branch -M main
+git remote add origin https://github.com/seu-usuario/jogo-da-forca.git
+git push -u origin main
